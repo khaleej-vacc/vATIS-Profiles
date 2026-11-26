@@ -2,7 +2,7 @@
   "name": "Doha FIR (OTDF)",
   "id": "e174985f-1e99-4329-8cd1-7cb035c93053",
   "updateUrl": "https://raw.githubusercontent.com/khaleej-vacc/vATIS-Profiles/refs/heads/main/vATIS%20Profile%20-%20Doha%20FIR%20(OTDF).json",
-  "updateSerial": 2026112601,
+  "updateSerial": 2026112602,
   "stations": [
     {
       "id": "a07c0657-751d-42b1-a982-515c7bc499cc",
@@ -2285,7 +2285,7 @@
           "name": "34L/R | DUAL",
           "airportConditions": "",
           "notams": "",
-          "template": "[TIME] [FACILITY] DEP ATIS [ID].\r\nRWY IN USE 34 RIGHT AND 34 LEFT.\r\nALL DEPARTURES REMAIN ON TOWER FREQ UNTIL\r\nTRANSFERRED.\r\nDEPARTURES RWY 34 R, EXP YAMEEN 1, AS PER NOTAM A 1077 / 26.\r\nDEPARTURES RWY 34 L, EXP LUSAIL 1, AS PER NOTAM A 1080 / 26.\r\nTWY A 5, A 6, A 7 AND INT TWY A 2 CLSD.\r\n[NOTAMS]\r\n[ARPT_COND]\r\nWIND RWY 34L [SURFACE_WIND].\r\nWIND RWY 34R [SURFACE_WIND].\r\n[VIS][RVR].\r\n[CLOUDS]\r\n[TEMP] [DEW].\r\n[PRESSURE].\r\n[TREND].\r\n[CLOSING]",
+          "template": "[TIME] [FACILITY] DEP ATIS [ID].\r\nRWY IN USE 34 RIGHT AND 34 LEFT.\r\nALL DEPARTURES REMAIN ON TOWER FREQ UNTIL\r\nTRANSFERRED.\r\nTWY A 5, A 6, A 7 AND INT TWY A 2 CLSD.\r\n[NOTAMS]\r\n[ARPT_COND]\r\nWIND RWY 34L [SURFACE_WIND].\r\nWIND RWY 34R [SURFACE_WIND].\r\n[VIS][RVR].\r\n[CLOUDS]\r\n[TEMP] [DEW].\r\n[PRESSURE].\r\n[TREND].\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2300,7 +2300,7 @@
           "id": "de1ab6ba-a25d-4b16-949d-fc905a591da9",
           "ordinal": 2,
           "name": "16L/R | DUAL",
-          "template": "[TIME] [FACILITY] DEP ATIS [ID].\r\nRWY IN USE 16 RIGHT AND 16 LEFT.\r\nALL DEPARTURES REMAIN ON TOWER FREQ UNTIL\r\nTRANSFERRED.\r\nDEPARTURES RWY 16 R, EXP WAKRAH 1, AS PER NOTAM A 1079 / 26.\r\nDEPARTURES RWY 16 L, EXP ZURDOS 1, AS PER NOTAM A 1078 / 26.\r\nTWY A 5, A 6, A 7 AND INT TWY A 2 CLSD.\r\n[NOTAMS]\r\n[ARPT_COND]\r\nWIND RWY 16L [SURFACE_WIND].\r\nWIND RWY 16R [SURFACE_WIND].\r\n[VIS][RVR].\r\n[CLOUDS]\r\n[TEMP] [DEW].\r\n[PRESSURE].\r\n[TREND].\r\n[CLOSING]",
+          "template": "[TIME] [FACILITY] DEP ATIS [ID].\r\nRWY IN USE 16 RIGHT AND 16 LEFT.\r\nALL DEPARTURES REMAIN ON TOWER FREQ UNTIL\r\nTRANSFERRED.\r\nTWY A 5, A 6, A 7 AND INT TWY A 2 CLSD.\r\n[NOTAMS]\r\n[ARPT_COND]\r\nWIND RWY 16L [SURFACE_WIND].\r\nWIND RWY 16R [SURFACE_WIND].\r\n[VIS][RVR].\r\n[CLOUDS]\r\n[TEMP] [DEW].\r\n[PRESSURE].\r\n[TREND].\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2315,7 +2315,7 @@
           "id": "54fefb70-1c25-4091-a0af-9c6a72b37b7e",
           "ordinal": 3,
           "name": "34L | SRO",
-          "template": "[TIME] [FACILITY] DEP ATIS [ID].\r\nRWY IN USE 34 LEFT.\r\nALL DEPARTURES REMAIN ON TOWER FREQ UNTIL\r\nTRANSFERRED.\r\nDEPARTURES RWY 34 L, EXP LUSAIL 1, AS PER NOTAM A 1080 / 26.\r\nTWY A 5, A 6, A 7 AND INT TWY A 2 CLSD.\r\nRWY 34 R AND RWY 16 L CLOSED.\r\n[NOTAMS]\r\n[ARPT_COND]\r\nWIND RWY 34L [SURFACE_WIND].\r\n[VIS][RVR].\r\n[CLOUDS]\r\n[TEMP] [DEW].\r\n[PRESSURE].\r\n[TREND].\r\n[CLOSING]",
+          "template": "[TIME] [FACILITY] DEP ATIS [ID].\r\nRWY IN USE 34 LEFT.\r\nALL DEPARTURES REMAIN ON TOWER FREQ UNTIL\r\nTRANSFERRED.\r\nTWY A 5, A 6, A 7 AND INT TWY A 2 CLSD.\r\nRWY 34 R AND RWY 16 L CLOSED.\r\n[NOTAMS]\r\n[ARPT_COND]\r\nWIND RWY 34L [SURFACE_WIND].\r\n[VIS][RVR].\r\n[CLOUDS]\r\n[TEMP] [DEW].\r\n[PRESSURE].\r\n[TREND].\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2330,7 +2330,7 @@
           "id": "328030f9-2b88-44a9-a4af-f3f7ad48abe3",
           "ordinal": 3,
           "name": "34R | SRO",
-          "template": "[TIME] [FACILITY] DEP ATIS [ID].\r\nRWY IN USE 34 RIGHT.\r\nALL DEPARTURES REMAIN ON TOWER FREQ UNTIL\r\nTRANSFERRED.\r\nDEPARTURES RWY 34 R, EXP YAMEEN 1, AS PER NOTAM A 1077 / 26.\r\nTWY A 5, A 6, A 7 AND INT TWY A 2 CLSD.\r\nRWY 34 L UNAVAILABLE.\r\n[NOTAMS]\r\n[ARPT_COND]\r\nWIND RWY 34R [SURFACE_WIND].\r\n[VIS][RVR].\r\n[CLOUDS]\r\n[TEMP] [DEW].\r\n[PRESSURE].\r\n[TREND].\r\n[CLOSING]",
+          "template": "[TIME] [FACILITY] DEP ATIS [ID].\r\nRWY IN USE 34 RIGHT.\r\nALL DEPARTURES REMAIN ON TOWER FREQ UNTIL\r\nTRANSFERRED.\r\nTWY A 5, A 6, A 7 AND INT TWY A 2 CLSD.\r\nRWY 34 L UNAVAILABLE.\r\n[NOTAMS]\r\n[ARPT_COND]\r\nWIND RWY 34R [SURFACE_WIND].\r\n[VIS][RVR].\r\n[CLOUDS]\r\n[TEMP] [DEW].\r\n[PRESSURE].\r\n[TREND].\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2345,7 +2345,7 @@
           "id": "6478b8c4-fda5-48c4-ba77-6db14a7ddfed",
           "ordinal": 5,
           "name": "16L | SRO",
-          "template": "[TIME] [FACILITY] DEP ATIS [ID].\r\nRWY IN USE 16 LEFT.\r\nALL DEPARTURES REMAIN ON TOWER FREQ UNTIL\r\nTRANSFERRED.\r\nDEPARTURES RWY 16 L, EXP ZURDOS 1, AS PER NOTAM A 1078 / 26.\r\nTWY A 5, A 6, A 7 AND INT TWY A 2 CLSD.\r\nRWY 16 R AND RWY 34 L CLOSED.\r\n[NOTAMS]\r\n[ARPT_COND]\r\nWIND RWY 16L [SURFACE_WIND].\r\n[VIS][RVR].\r\n[CLOUDS]\r\n[TEMP] [DEW].\r\n[PRESSURE].\r\n[TREND].\r\n[CLOSING]",
+          "template": "[TIME] [FACILITY] DEP ATIS [ID].\r\nRWY IN USE 16 LEFT.\r\nALL DEPARTURES REMAIN ON TOWER FREQ UNTIL\r\nTRANSFERRED.\r\nTWY A 5, A 6, A 7 AND INT TWY A 2 CLSD.\r\nRWY 16 R AND RWY 34 L CLOSED.\r\n[NOTAMS]\r\n[ARPT_COND]\r\nWIND RWY 16L [SURFACE_WIND].\r\n[VIS][RVR].\r\n[CLOUDS]\r\n[TEMP] [DEW].\r\n[PRESSURE].\r\n[TREND].\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2361,7 +2361,7 @@
           "ordinal": 6,
           "name": "16R | SRO",
           "notams": "",
-          "template": "[TIME] [FACILITY] DEP ATIS [ID].\r\nRWY IN USE 16 RIGHT.\r\nALL DEPARTURES REMAIN ON TOWER FREQ UNTIL\r\nTRANSFERRED.\r\nDEPARTURES RWY 16 R, EXP WAKRAH 1, AS PER NOTAM A 1079 / 26.\r\nTWY A 5, A 6, A 7 AND INT TWY A 2 CLSD.\r\nRWY 16 L AND RWY 34 R CLOSED.\r\n[NOTAMS]\r\n[ARPT_COND]\r\nWIND RWY 16R [SURFACE_WIND].\r\n[VIS][RVR].\r\n[CLOUDS]\r\n[TEMP] [DEW].\r\n[PRESSURE].\r\n[TREND].\r\n[CLOSING]",
+          "template": "[TIME] [FACILITY] DEP ATIS [ID].\r\nRWY IN USE 16 RIGHT.\r\nALL DEPARTURES REMAIN ON TOWER FREQ UNTIL\r\nTRANSFERRED.\r\nTWY A 5, A 6, A 7 AND INT TWY A 2 CLSD.\r\nRWY 16 L AND RWY 34 R CLOSED.\r\n[NOTAMS]\r\n[ARPT_COND]\r\nWIND RWY 16R [SURFACE_WIND].\r\n[VIS][RVR].\r\n[CLOUDS]\r\n[TEMP] [DEW].\r\n[PRESSURE].\r\n[TREND].\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
