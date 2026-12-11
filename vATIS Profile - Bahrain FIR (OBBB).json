@@ -2,7 +2,7 @@
   "name": "Bahrain FIR (OBBB)",
   "id": "32266f9b-737b-4d45-90e7-0dbf44396d6f",
   "updateUrl": "https://raw.githubusercontent.com/khaleej-vacc/vATIS-Profiles/refs/heads/main/vATIS%20Profile%20-%20Bahrain%20FIR%20(OBBB).json",
-  "updateSerial": 2026121101,
+  "updateSerial": 2026121102,
   "stations": [
     {
       "id": "dae50269-16c9-4149-882b-1fa5636ad272",
@@ -2437,14 +2437,9 @@
       ],
       "notamDefinitions": [
         {
-          "text": "CTN FLOCKS OF BIRDS IN\r\nTHE VICINITY OF THE\r\nAERODROME.",
+          "text": "CTN FLOCKS OF BIRDS IN\r\nTHE VICINITY OF THE\r\nAERODROME",
           "ordinal": 1,
           "enabled": true
-        },
-        {
-          "text": "AD WARNING....THUNDER STORM AND RA FCST SFC WSPD 22 KT MAX 35 KT",
-          "ordinal": 2,
-          "enabled": false
         }
       ],
       "datisTextReplacements": [],
